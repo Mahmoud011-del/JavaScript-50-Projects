@@ -1,0 +1,153 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  letter-spacing: 0.6px;
+}
+body {
+  font-family: "Inter", sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background-color: #f1f3f8;
+}
+.parent {
+  width: 500px;
+  height: 610px;
+  background-color: #ffffff;
+  padding: 40px;
+  border-radius: 10px;
+}
+.title h1 {
+  color: #171b24;
+  margin-bottom: 10px;
+  font-weight: 700;
+  font-size: 36px;
+}
+.title span {
+  color: #58657a;
+  font-size: 16px;
+  font-weight: 500;
+}
+.main-temp {
+  margin-top: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+label {
+  font-size: 16px;
+  font-weight: 500;
+}
+#temp {
+  font-size: 18px;
+  font-weight: 600;
+  padding: 8px;
+  border: 2px solid #58657a;
+  outline: 0;
+  border-radius: 10px;
+  margin-top: 5px;
+}
+
+.error {
+  color: red;
+  font-size: 12px;
+  font-weight: 500;
+  display: none;
+}
+.convert {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 30px;
+  position: relative;
+}
+.icon-convert {
+  background-color: #eee;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  right: 50%;
+  transform: translateX(50%);
+  bottom: 0;
+}
+.icon-convert svg {
+  height: 40px;
+  width: 40px;
+  color: #2453e6;
+  padding: 10px;
+  rotate: 90deg;
+}
+.from,
+.to {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  width: calc(80% / 2);
+}
+
+select {
+  width: 100%;
+  height: 40px;
+  outline: none;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 45px;
+  margin-top: 20px;
+  padding: 15px;
+  border-radius: 10px;
+  border: 0;
+  background-color: #2453e6;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.result {
+  padding: 20px;
+  width: 100%;
+  height: 200px;
+  background-color: #eef3ff;
+  margin-top: 20px;
+  border-radius: 10px;
+}
+.result h6 {
+  color: #58657a;
+  font-size: 12px;
+  font-weight: 500;
+}
+.result span {
+  color: #000;
+  font-size: 50px;
+  font-weight: 700;
+  display: block;
+  margin-bottom: 20px;
+}
+.result h5 {
+  color: #58657a;
+}
+hr {
+  border: none;
+  height: 1px;
+  background-color: #e5e7eb;
+  margin: 25px 0 5px;
+  width: 100%;
+}
+
+/* hidden  Number Input Spinner */
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
