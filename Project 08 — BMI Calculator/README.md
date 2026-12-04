@@ -106,7 +106,7 @@ BMI is a general screening measure and may not accurately reflect individual hea
 
 Front-End Developer
 
-[GitHub](https://github.com/Mahmoud011-del)
+[GitHub](https://mahmoud011-del.github.io/JavaScript-50-Projects/Project%2008%20%E2%80%94%20BMI%20Calculator/)
 
 ---
 
