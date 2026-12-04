@@ -4,9 +4,18 @@ A simple and interactive BMI (Body Mass Index) Calculator built using HTML, CSS,
 
 The application allows users to calculate their BMI based on weight and height, view their BMI category, and get a general health-related description.
 
-## 🚀 Live Demo
 
-[View Live Demo](#)
+### Live Demo
+
+<p align="center">
+
+  <a href="https://mahmoud011-del.github.io/JavaScript-50-Projects/Project%2008%20%E2%80%94%20BMI%20Calculator/" target="_blank">
+  website</a>
+
+
+</p>
+
+
 
 ## ✨ Features
 
