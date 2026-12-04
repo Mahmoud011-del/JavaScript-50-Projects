@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project 08 — BMI Calculator</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+        integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="main.css">
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <i class="fa-solid fa-weight-scale"></i>
+            <h1>BMI Calculator</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#Calculator">Calculator</a></li>
+                <li><a href="#About">About BMI</a></li>
+                <li><a href="#Disclaimer">Disclaimer</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <div class="hero-section">
+            <span>Health check in seconds</span>
+            <h3 class="title">Calculate Your BMI</h3>
+            <p class="desc">Enter your weight and height to get a quick estimate of your Body Mass Index and where it
+                falls on the
+                standard adult range.</p>
+        </div>
+        <div class="calculator-section" id="Calculator">
+            <div class="input">
+                <h2>Your measurements</h2>
+                <h5>Use metric units. Both fields are required.</h5>
+                <div class="weight">
+                    <label for="weight"><img src="https://cdn.jsdelivr.net/npm/@thesvg/ui/dist/svg/user/glass.svg"
+                            width="26" height="26" alt="" />Weight</label>
+                    <input type="number" id="weight" placeholder="e.g. 70">
+                    <span class="unit">kg</span>
+                </div>
+                <small class="Between-w"></small>
+                <strong id="range_weight"></strong>
+                <div class="height">
+                    <label for="height"><!-- from a CDN, no install -->
+                        <img src="https://cdn.jsdelivr.net/npm/@thesvg/ui/dist/svg/ruler/glass.svg" width="24"
+                            height="24" alt="" />Height</label>
+                    <input type="number" id="height" placeholder="e.g. 175">
+                    <span class="unit">cm</span>
+                </div>
+                <small class="Between-h"></small>
+                <strong id="range_height"></strong>
+                <hr>
+                <div class="buttons">
+                    <button class="calculate">
+                        <i class="fa-solid fa-check"></i>
+                        Calculate BMI
+                    </button>
+
+                    <button class="reset">
+                        <i class="fa-solid fa-rotate-left"></i>
+                        Reset
+                    </button>
+                </div>
+            </div>
+
+            <div class="output_1">
+                <h2>Your result</h2>
+                <h5>Your BMI and category appear here....</h5>
+
+                <div class="nodisplay">
+                    <i class="fa-solid fa-weight-scale"></i>
+                </div>
+
+
+            </div>
+
+            <div class="output_2">
+                <h2>Your result</h2>
+                <div class="info">
+                    <div class="result">
+                        <h3>Body Mass Index</h3>
+                        <h6 id="displayresult"></h6>
+                    </div>
+                    <div class="divofstate">
+                        <span class="state">Overweight</span>
+                    </div>
+                </div>
+                <div class="explain">
+                    <p>Your BMI is slightly above the typical healthy range. Small, sustainable changes to diet and
+                        activity can help.</p>
+                </div>
+            </div>
+        </div>
+        <div class="information-section" id="About">
+
+
+
+            <div class="BMI">
+                <strong>What is BMI ?</strong>
+                <p>Body Mass Index is a simple ratio of weight to height. It is calculated by dividing your weight in
+                    kilograms by your height in meters squared. It gives a quick, population-level snapshot that is easy
+                    to
+                    compare over time.</p>
+            </div>
+
+            <div class="AdultBMI">
+                <h2>Adult BMI categories</h2>
+                <div class="line"> <span>Underweight</span>
+                    <small>Below 18.5</small>
+                </div>
+                <hr>
+                <div class="line">
+                    <span>Normal weight</span>
+                    <small>18.5 to 24.9</small>
+                </div>
+                <hr>
+                <div class="line">
+                    <span>Overweight</span>
+                    <small>25.0 to 29.9</small>
+                </div>
+                <hr>
+                <div class="line">
+                    <span>Obesity</span>
+                    <small>30.0 and above</small>
+                </div>
+            </div>
+
+
+        </div>
+        <div class="alert" id="Disclaimer">
+            <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" overflow="visible">
+                <defs>
+                    <filter id="circle-alert-glass-sh" x="-25%" y="-25%" width="150%" height="160%"
+                        color-interpolation-filters="sRGB">
+                        <feDropShadow dx="0" dy="1" stdDeviation="0.9" flood-color="currentColor"
+                            flood-opacity="0.35" />
+                    </filter>
+                </defs>
+                <g filter="url(#circle-alert-glass-sh)">
+                    <defs>
+                        <linearGradient id="circle-alert-glass-g" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0"
+                            y2="24">
+                            <stop offset="0" stop-color="currentColor" stop-opacity="0.78" />
+                            <stop offset="1" stop-color="currentColor" stop-opacity="0.36" />
+                        </linearGradient>
+                        <linearGradient id="circle-alert-glass-ge" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0"
+                            y2="24">
+                            <stop offset="0" stop-color="currentColor" stop-opacity="1" />
+                            <stop offset="1" stop-color="currentColor" stop-opacity="0.12" />
+                        </linearGradient>
+                        <linearGradient id="circle-alert-glass-gr" gradientUnits="userSpaceOnUse" x1="2.5" y1="2.5"
+                            x2="21.5" y2="21.5">
+                            <stop offset="0.25" stop-color="#fff" />
+                            <stop offset="1" stop-color="#9d9d9d" />
+                        </linearGradient>
+                        <mask id="circle-alert-glass-gs" maskUnits="userSpaceOnUse" x="-2" y="-2" width="28"
+                            height="28">
+                            <rect x="-2" y="-2" width="28" height="28" fill="url(#circle-alert-glass-gr)" />
+                        </mask>
+                        <mask id="circle-alert-glass-gm" maskUnits="userSpaceOnUse" x="-2" y="-2" width="28"
+                            height="28">
+                            <path
+                                d="M21.5 12C21.5 17.247 17.247 21.5 12 21.5C6.753 21.5 2.5 17.247 2.5 12C2.5 6.753 6.753 2.5 12 2.5C17.247 2.5 21.5 6.753 21.5 12Z"
+                                fill="none" stroke="#fff" stroke-width="1.05" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </mask>
+                        <mask id="circle-alert-glass-gp" maskUnits="userSpaceOnUse" x="-2" y="-2" width="28"
+                            height="28">
+                            <rect x="-2" y="-2" width="28" height="28" fill="#fff" />
+                            <path d="M12 7.5L12 13" fill="none" stroke="#000" stroke-opacity="0.92" stroke-width="1.47"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                            <path d="M12 16L12 16.5" fill="none" stroke="#000" stroke-opacity="0.92" stroke-width="1.47"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                        </mask>
+                        <mask id="circle-alert-glass-go" maskUnits="userSpaceOnUse" x="-2" y="-2" width="28"
+                            height="28">
+                            <rect x="-2" y="-2" width="28" height="28" fill="#fff" />
+                            <path
+                                d="M21.5 12C21.5 17.247 17.247 21.5 12 21.5C6.753 21.5 2.5 17.247 2.5 12C2.5 6.753 6.753 2.5 12 2.5C17.247 2.5 21.5 6.753 21.5 12Z"
+                                fill="#000" />
+                        </mask>
+                    </defs>
+                    <g mask="url(#circle-alert-glass-gp)">
+                        <g mask="url(#circle-alert-glass-gs)">
+                            <path
+                                d="M21.5 12C21.5 17.247 17.247 21.5 12 21.5C6.753 21.5 2.5 17.247 2.5 12C2.5 6.753 6.753 2.5 12 2.5C17.247 2.5 21.5 6.753 21.5 12Z"
+                                fill="url(#circle-alert-glass-g)" stroke="none" />
+                        </g>
+                    </g>
+                    <path d="M12 7.5L12 13" fill="none" stroke="url(#circle-alert-glass-ge)" stroke-width="1.05"
+                        stroke-linecap="round" stroke-linejoin="round" mask="url(#circle-alert-glass-go)" />
+                    <path d="M12 16L12 16.5" fill="none" stroke="url(#circle-alert-glass-ge)" stroke-width="1.05"
+                        stroke-linecap="round" stroke-linejoin="round" mask="url(#circle-alert-glass-go)" />
+                    <rect x="-2" y="-2" width="28" height="28" fill="url(#circle-alert-glass-ge)"
+                        mask="url(#circle-alert-glass-gm)" />
+                </g>
+            </svg>
+            <p><strong>Not a medical diagnosis.</strong> BMI is an estimate only. It does not diagnose health conditions
+                and may not reflect your individual health, especially for athletes, older adults, pregnant people, or
+                those with high muscle mass.</p>
+        </div>
+    </main>
+    <footer>
+        © BMI Calculator. For informational purposes only.
+    </footer>
+    <script src="./script.js"></script>
+</body>
+
+</html>
