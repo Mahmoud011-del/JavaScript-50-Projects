@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project-09-Sipmple_Calulator</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+        integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./src/main.css">
+    <script defer src="./src/script.js"></script>
+</head>
+
+<body>
+    <div class="calculator">
+        <h1>Simple Calulator</h1>
+        <div class="display">
+            <span id="show-display">0</span>
+        </div>
+        <div class="buttons">
+            <button class="ac f-col" id="clear">AC</button>
+            <button class="f-col" id="backspace"><i class="fa-solid fa-delete-left"></i></button>
+            <button class="f-col operator" id="percentage" data-operator="%"><i
+                    class="fa-solid fa-percent"></i></button>
+            <button class="operator" data-operator="/"><i class="fa-solid fa-divide"></i></button>
+            <button class="number">7</button>
+            <button class="number">8</button>
+            <button class="number">9</button>
+            <button class="operator" data-operator="*"><i class="fa-solid fa-xmark"></i></button>
+            <button class="number">4</button>
+            <button class="number">5</button>
+            <button class="number">6</button>
+            <button class="operator" data-operator="-"><i class="fa-solid fa-minus"></i></button>
+            <button class="number">1</button>
+            <button class="number">2</button>
+            <button class="number">3</button>
+            <button class="operator" data-operator="+"><i class="fa-solid fa-plus"></i></button>
+            <button class="number">.</button>
+            <button class="number">0</button>
+            <button class="number">00</button>
+            <button class=" eq ac" id="equal"><i class="fa-solid fa-equals"></i></button>
+        </div>
+    </div>
+</body>
+
+</html>
